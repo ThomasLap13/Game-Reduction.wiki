@@ -11,7 +11,7 @@ include '../includes/header.php';
 
 <head>
     <title>Discord - Game Réduction</title>
-</head>`
+</head>
 
 <main>
 contenu avec les div en respectant un exemple d'une autre page
