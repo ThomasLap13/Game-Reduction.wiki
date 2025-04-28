@@ -17,9 +17,9 @@ include '../includes/header.php';
 contenu avec les div en respectant un exemple d'une autre page
 </main>`
 
-`<?php`
-`include '../includes/footer.php';`
-`?>`
+<?php
+include '../includes/footer.php';
+?>`
 
 ***
 
