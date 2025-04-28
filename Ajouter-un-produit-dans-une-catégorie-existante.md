@@ -1,26 +1,36 @@
-Dans un premier temps il faut récupérer le code source du site et le dossier .git
-Apres on va aller dans shopping, et on créer notre page en suivant bien la typologie de base de l'arborescence.
+# Guide de Création de Page pour le Site
 
-***
+## Étape 1 : Récupération du Code Source
 
-Dans ce fichier c'est sous la forme :
+Dans un premier temps, il faut récupérer le code source du site ainsi que le dossier `.git`.
 
-> <?php
-> include '../includes/header.php';
-> ?>
+## Étape 2 : Création de la Page
 
-> <head>
->     <title>Discord - Game Réduction</title>
-> </head>
+1. **Accéder au Dossier `shopping`** :
+   - Rendez-vous dans le dossier `shopping`.
 
-> <main>
-> contenu avec les div en respectant un exemple d'une autre page
-> </main>
+2. **Créer la Nouvelle Page** :
+   - Créez votre page en suivant bien la typologie de base de l'arborescence.
+
+---
+
+## Structure du Fichier
+
+Le fichier doit être structuré de la manière suivante :
+
+```php
+<?php
+include '../includes/header.php';
+?>
+
+<head>
+    <title>Discord - Game Réduction</title>
+</head>
+
+<main>
+    <!-- Contenu avec les div en respectant un exemple d'une autre page -->
+</main>
 
 <?php
 include '../includes/footer.php';
-?>`
-
-***
-
-Maintenant dans le fichier de la catégorie .php on duplique la carte avec un exemple et on custom.
+?>
