@@ -4,17 +4,18 @@ Apres on va aller dans shopping, et on créer notre page en suivant bien la typo
 ***
 
 Dans ce fichier c'est sous la forme :
-`<?php`
-`include '../includes/header.php';`
-`?>`
 
-`<head>`
-    `<title>Discord - Game Réduction</title>`
-`</head>`
+`<?php
+include '../includes/header.php';
+?>
 
-`<main>`
-`contenu avec les div en respectant un exemple d'une autre page`
-`</main>`
+<head>
+    <title>Discord - Game Réduction</title>
+</head>`
+
+<main>
+contenu avec les div en respectant un exemple d'une autre page
+</main>`
 
 `<?php`
 `include '../includes/footer.php';`
