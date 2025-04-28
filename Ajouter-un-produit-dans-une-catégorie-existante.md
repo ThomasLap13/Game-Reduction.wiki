@@ -24,7 +24,7 @@ include '../includes/header.php';
 ?>
 
 <head>
-    <title>Discord - Game Réduction</title>
+    <title>Nom du Produit - Game Réduction</title>
 </head>
 
 <main>
